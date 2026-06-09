@@ -11,6 +11,8 @@ Command: ./RK_MIPSA -f source_file_name.asm
 
 Example Command: ./RK_MIPSA -f ./NARAYANA_NUM.asm
 
+MIPS Assembly Reference: https://www.amazon.com/Computer-Organization-Design-MIPS-Architecture/dp/0124077269
+
 Contact: rasheedkibria1995@gmail.com
 
 Copyright (C) 2020-2026 Rasheed Kibria
